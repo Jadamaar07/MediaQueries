@@ -1,0 +1,108 @@
+body{
+    background-image: url("https://www.shutterstock.com/image-photo/saratoga-springs-new-york-usa-260nw-2211511473.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.titulo {
+    text-align: center;
+    color: white;
+    font-size: 2.5rem;
+    margin: 20px 0;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+/*Contenedor principal que usamos para el div pricipal*/
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    background-color: rgb(250, 0, 0);
+    margin: 60px;
+    justify-content: space-around;
+    padding: 100px;
+    
+}
+/*El contenedor hijo donde vamos a manipular los objetos*/
+.tarjeta{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+    text-align: center;
+    background-color: blue;
+    transition: all 0.4s ease-in-out;
+    transform-origin: center;
+}  
+/*No se que mas comentar jajaj un hover pa que se vea bonito*/
+.tarjeta:hover{
+    transform: scale(1.05);
+    background-color: slateblue;
+    box-shadow: 0 4px 8px;
+}
+/*Un boton 😁*/
+button{
+    color: black;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+    /*transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);*/
+}
+/*El propio boton bonito 😎*/
+button:hover{
+    background-color: rgb(247, 250, 60);
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px;
+
+}
+/*La imagen (con lo que mas batalle desde esta mañana)*/
+img{
+    width: 220px;
+    height: 220px;
+    margin: auto;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+    object-fit: cover;
+}
+
+img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px;
+
+}
+/*Media queries requeridas en el trabajo para cambiar color dependiendo la pantalla, donde tambien cambia la imagen*/
+@media (max-width:767px){
+    .tarjeta{
+        background-color: yellow;
+        color: black;
+        width: 100px;
+    }
+    img{
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+    object-fit: cover;
+    }
+}
+/*Lo mismo de arriba pero con la pantalla mediana */
+@media (min-width: 768px) and (max-width: 1023px){
+    .tarjeta{
+        background-color: green;
+        color: white;
+        width: 100px;
+    }
+    img{
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+    object-fit: cover;
+
+    }
+}
+
+/*Profe dira que apenas empece el trabajo en la noche pero tenia problema de capa 8 desde esta mañana 😭😭*/
